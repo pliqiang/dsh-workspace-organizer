@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Workspace Organizer",
-    "description": "Raise a Workspace after a conversation, pin Workspaces with a Host-persisted pin, move idle ones into an “Idle” tab, and lay the sidebar panel entries out as a compact two-column grid."
+    "description": "Raise a Workspace after a conversation, pin Workspaces with a Host-persisted pin, move idle ones into an “Idle” tab, and lay the sidebar panel entries out as a compact two-column grid.",
+    "detail": "docs/DETAIL.md"
   }
 }
