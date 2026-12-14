@@ -1,0 +1,18 @@
+# dsh-workspace-organizer — bundle patch
+#
+# 插入一个双面条目：
+#   - 宿主半边（index.js）注册 GET|POST /plugins/dsh-workspace-organizer/state，
+#     把「工作区置顶集合」持久化到 <DSH_HOME>/storages/dsh-workspace-organizer/state.json，
+#     跨浏览器、清缓存、换设备都不丢；localStorage 只作首帧缓存与旧数据迁移源。
+#   - 浏览器半边（client.js）由 package.json 的 `dsh.client` 声明自动挂载：
+#     套住侧栏的 WorkspaceBrowser 注册，投影工作区分组顺序（活跃在上、闲置进合集），
+#     并在工作区行上补一个与官方同款的图钉按钮。
+#
+# 可选配置 stateFile：把状态文件指到别处（默认见上）。
+#   config:
+#     stateFile: 'D:\dsh-data\workspace-organizer.json'
+
+- insert:
+    - id: workspace-organizer
+      name: dsh-workspace-organizer
+      config: {}
